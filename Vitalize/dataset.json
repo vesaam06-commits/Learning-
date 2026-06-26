@@ -1,0 +1,11 @@
+[
+  {
+    "task": "Write a Python function that extracts the AWS account ID from an ARN (Amazon Resource Name) string"
+  },
+  {
+    "task": "Create a JSON object that represents an AWS IAM policy allowing s3:GetObject and s3:PutObject actions on a specific S3 bucket named 'my-app-bucket'"
+  },
+  {
+    "task": "Write a regular expression that matches valid AWS S3 bucket names (3-63 characters, lowercase letters, numbers, hyphens, no consecutive hyphens, no hyphens at start/end)"
+  }
+]
